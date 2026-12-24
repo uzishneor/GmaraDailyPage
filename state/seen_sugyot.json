@@ -12,5 +12,12 @@
     "concept_slug": "two-travelers-one-water-jug",
     "sent_at": "2026-12-23",
     "embedding": null
+  },
+  {
+    "id": "gittin-59b",
+    "ref": "Gittin 59b",
+    "concept_slug": "ways-of-peace-property-rules",
+    "sent_at": "2026-12-24",
+    "embedding": null
   }
 ]
